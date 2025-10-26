@@ -1,0 +1,568 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ATUAN_225051183\\RecipeManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\scripts\\bootstrap.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\scripts\\bootstrap.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\controllers\\recipescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\controllers\\recipescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\views\\recipes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\views\\recipes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\views\\recipes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\views\\recipes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\views\\recipes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\views\\recipes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\views\\recipes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\views\\recipes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\migrations\\202510130104380_initialcreate3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\migrations\\202510130104380_initialcreate3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\models\\recipecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\models\\recipecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\migrations\\202510130102282_initialcreate2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\migrations\\202510130102282_initialcreate2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\migrations\\202510130051371_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\migrations\\202510130051371_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|d:\\atuan_225051183\\recipemanagement\\recipemanagement\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C59148-1F39-4A0A-B801-7E7961296483}|RecipeManagement\\RecipeManagement.csproj|solutionrelative:recipemanagement\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "RecipeManagement\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAADwv5YBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T02:24:34.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountViewModels.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\AccountViewModels.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Models\\AccountViewModels.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\AccountViewModels.cs",
+              "RelativeToolTip": "RecipeManagement\\Models\\AccountViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T02:23:03.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "bootstrap.min.js",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Scripts\\bootstrap.min.js",
+              "RelativeDocumentMoniker": "RecipeManagement\\Scripts\\bootstrap.min.js",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Scripts\\bootstrap.min.js",
+              "RelativeToolTip": "RecipeManagement\\Scripts\\bootstrap.min.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-13T02:11:46.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Global.asax.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Global.asax.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Global.asax.cs",
+              "RelativeToolTip": "RecipeManagement\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T02:07:12.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwD4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T02:00:13.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "RecipeManagement\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T01:55:48.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:07:26.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\App_Start\\BundleConfig.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "RecipeManagement\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T01:19:31.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Create.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Create.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Create.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:17:39.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:50:47.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:05:26.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Views\\Home\\Details.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:06:02.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Edit.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Edit.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Edit.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:18:00.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Delete.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Delete.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:18:19.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Index.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Index.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Index.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Views\\Recipes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:17:12.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:16:44.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:16:28.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:15:57.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T01:15:34.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RecipesController.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Controllers\\RecipesController.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Controllers\\RecipesController.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Controllers\\RecipesController.cs",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Controllers\\RecipesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T01:11:33.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwDcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T01:10:33.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminAreaRegistration.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeToolTip": "RecipeManagement\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T01:10:05.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "RecipeManagement\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T01:05:16.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "202510130104380_InitialCreate3.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Migrations\\202510130104380_InitialCreate3.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Migrations\\202510130104380_InitialCreate3.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Migrations\\202510130104380_InitialCreate3.cs",
+              "RelativeToolTip": "RecipeManagement\\Migrations\\202510130104380_InitialCreate3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T01:04:42.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "202510130102282_InitialCreate2.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Migrations\\202510130102282_InitialCreate2.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Migrations\\202510130102282_InitialCreate2.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Migrations\\202510130102282_InitialCreate2.cs",
+              "RelativeToolTip": "RecipeManagement\\Migrations\\202510130102282_InitialCreate2.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T01:02:33.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "202510130051371_InitialCreate.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Migrations\\202510130051371_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Migrations\\202510130051371_InitialCreate.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Migrations\\202510130051371_InitialCreate.cs",
+              "RelativeToolTip": "RecipeManagement\\Migrations\\202510130051371_InitialCreate.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvyIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T00:51:41.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "RecipeManagement\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T00:51:26.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IdentityModels.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\IdentityModels.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Models\\IdentityModels.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\IdentityModels.cs",
+              "RelativeToolTip": "RecipeManagement\\Models\\IdentityModels.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T00:50:49.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RecipeContext.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\RecipeContext.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Models\\RecipeContext.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\RecipeContext.cs",
+              "RelativeToolTip": "RecipeManagement\\Models\\RecipeContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T00:49:03.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Recipe.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\Recipe.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Models\\Recipe.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\Recipe.cs",
+              "RelativeToolTip": "RecipeManagement\\Models\\Recipe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T00:48:27.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "RecipeManagement\\Models\\Category.cs",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Models\\Category.cs",
+              "RelativeToolTip": "RecipeManagement\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T00:48:05.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Web.config",
+              "RelativeDocumentMoniker": "RecipeManagement\\Web.config",
+              "ToolTip": "D:\\ATUAN_225051183\\RecipeManagement\\RecipeManagement\\Web.config",
+              "RelativeToolTip": "RecipeManagement\\Web.config",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-13T00:46:35.865Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

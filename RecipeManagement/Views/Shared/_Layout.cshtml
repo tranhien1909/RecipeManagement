@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewBag.Title</title>
+    @if (BundleTable.Bundles.GetRegisteredBundles().Any(b => b.Path == "~/Content/css"))
+    {
+        @Styles.Render("~/Content/css")
+    }
+    @if (BundleTable.Bundles.GetRegisteredBundles().Any(b => b.Path == "~/Content/admincss"))
+    {
+        @Styles.Render("~/Content/admincss")
+    }
+</head>
+<body>
+    @RenderBody()
+    @if (BundleTable.Bundles.GetRegisteredBundles().Any(b => b.Path == "~/bundles/jquery"))
+    {
+        @Scripts.Render("~/bundles/jquery")
+    }
+    @if (BundleTable.Bundles.GetRegisteredBundles().Any(b => b.Path == "~/bundles/bootstrap"))
+    {
+       <script src="~/Scripts/bootstrap.min.js"></script>
+    }
+    @if (BundleTable.Bundles.GetRegisteredBundles().Any(b => b.Path == "~/bundles/admin"))
+    {
+        @Scripts.Render("~/bundles/admin")
+    }
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

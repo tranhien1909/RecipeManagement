@@ -1,0 +1,16 @@
+﻿@model RecipeManagement.Models.Recipe
+@{
+    ViewBag.Title = "Recipe Details";
+}
+<div class="container mt-4">
+    <h2 class="mb-4">@Model.Title</h2>
+    <img src="@Model.ImageUrl" alt="@Model.Title" class="img-fluid mb-3" style="max-width: 100%; height: auto;" />
+    <div class="row">
+        <div class="col-md-8">
+            <p><strong>Description:</strong> @Model.Description</p>
+            <p><strong>Ingredients:</strong> @Model.Ingredients</p>
+            <p><strong>Steps:</strong> @Model.Steps</p>
+        </div>
+    </div>
+    @Html.ActionLink("Back to List", "Index", null, new { @class = "btn btn-secondary mt-3" })
+</div>
